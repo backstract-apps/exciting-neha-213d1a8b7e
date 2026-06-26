@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: exciting-neha-213d1a8b7e-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: exciting-neha-213d1a8b7e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
